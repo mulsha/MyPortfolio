@@ -1,0 +1,58 @@
+.timeline-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+  }
+  
+  .timeline-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 40px;
+  }
+  
+  .timeline {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+  }
+  
+  .timeline-item {
+    position: relative;
+    margin: 20px 0;
+    opacity: 0; /* Initially hidden */
+    transform: translateY(50px); /* Start from below */
+    transition: all 0.5s ease-out;
+  }
+  
+  .timeline-item.visible {
+    opacity: 1;
+    transform: translateY(0); /* Moves to the normal position */
+  }
+  
+  .timeline-item.left {
+    align-self: flex-start;
+    text-align: left;
+  }
+  
+  .timeline-item.right {
+    align-self: flex-end;
+    text-align: right;
+  }
+  
+  .timeline-content {
+    background: #f9f9f9;
+    padding: 15px 20px;
+    border-radius: 5px;
+    width: 45%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  }
+  
+  .timeline-item.left .timeline-content {
+    margin-left: 20px;
+  }
+  
+  .timeline-item.right .timeline-content {
+    margin-right: 20px;
+  }
+  

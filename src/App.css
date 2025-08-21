@@ -1,0 +1,491 @@
+@import url("https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Noto+Sans:ital,wght@0,900;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Noto+Sans:ital,wght@0,900;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Noto+Sans:ital,wght@0,900;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Noto+Sans:ital,wght@0,900;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Noto+Sans:ital,wght@0,900;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Space+Grotesk:wght@300..700&display=swap");
+
+body {
+  color: #ccc !important;
+  font-family: "Space Grotesk", sans-serif !important;
+}
+.mt-20 {
+  margin-top: 20px;
+}
+.mt-30 {
+  margin-top: 30px;
+}
+.mb-40 {
+  margin-bottom: 40px;
+}
+.mr-24 {
+  margin-right: 24px;
+}
+.prl-80 {
+  padding-right: 85px !important;
+  padding-left: 85px !important;
+}
+@media (max-width: 576px) {
+  .prl-80 {
+    padding-right: 15px !important;
+    padding-left: 15px !important;
+  }
+  
+}
+.container {
+  max-width: 1140px !important;
+}
+/* @media (min-width: 1400px) {
+  .container {
+    max-width: 1500px !important;
+  }
+  
+} */
+/* Header styles */
+
+.header {
+  background-color: #181818;
+  color: #fff;
+  padding: 1rem 0;
+}
+
+.logo h1 {
+  font-size: 2.0rem;
+  margin: 0;
+  color: #fff;
+}
+
+.navbar .nav-list {
+  list-style: none;
+  display: flex;
+  gap: 45px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar .nav-item a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition: color 0.3s ease;
+  font-weight: 600;
+}
+
+.navbar .nav-item a:hover {
+  color: #7b68ee;
+}
+
+/* Introduction Styles */
+.Introduction_bg_color {
+  background-color: #000000;
+}
+.Do_you_know {
+  background: linear-gradient(#ffbd39, #7b68ee);
+  background-clip: text;
+  color: #00000000;
+  font-family: "Kaushan Script", cursive;
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+.My_Name {
+  font-size: 3.5rem;
+  font-weight: 600;
+  line-height: 1.2em;
+  text-transform: capitalize;
+  font-family: "Space Grotesk", sans-serif;
+}
+.Animated_Type {
+  font-size: 30px;
+  font-weight: 600;
+}
+.Animated_Color {
+  color: #ffbd39;
+}
+.Name_Des {
+  font-size: 1rem;
+  line-height: 1.5em;
+  font-weight: normal;
+  font-family: "Space Grotesk", sans-serif;
+
+  color: #ffffff;
+}
+.Animation_Tool {
+  animation-duration: 2s;
+  animation-name: rotateln;
+}
+.Tools_Animation {
+  /* transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s,
+    transform var(100ms, 0.4s); */
+  transform-origin: center center;
+  transform: rotateZ(-2.5249999999999986deg);
+  transition-duration: 1s;
+  transition-property: transform, opacity;
+  transition-timing-function: cubic-bezier(0, 0.33, 0.07, 1.03);
+}
+
+@keyframes rotateln {
+  0% {
+    transform-origin: center;
+    transform: rotate3d(0, 0, 1, -200deg);
+    opacity: 0;
+  }
+  100% {
+    transform-origin: center;
+    transform: none;
+    opacity: 1;
+  }
+}
+
+/* About Me Styles */
+.About_bg {
+  background-color: #181818;
+}
+.AboutMe h5 {
+  color: #ffbd39;
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 15px;
+  font-family: "Space Grotesk", sans-serif;
+}
+.AboutMe h2 {
+  font-size: 22px;
+  line-height: 31px;
+  margin-bottom: 20px;
+  font-weight: 700;
+  font-family: "Space Grotesk", sans-serif;
+
+  color: #ccc;
+}
+.AboutMe h2 span {
+  color: #ffbd39;
+}
+.AboutMe p {
+  margin-bottom: 12px;
+  line-height: 24px;
+}
+.About_Social span {
+  float: left;
+  padding-right: 15px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  font-size: 18px;
+}
+.About_Social ul {
+  overflow: hidden;
+  list-style: none;
+}
+.About_Social ul li {
+  display: inline-block;
+  margin: 0px 3px;
+}
+.About_Icon{
+  width: fit-content;
+  padding: 11px;
+  border-radius: 50%;
+  background-color: #b5b2c83d;
+  display: flex
+;
+  justify-content: center;
+  align-items: center;
+}
+.Btn_1 {
+  background-color: #7b68ee;
+  padding: 12px 40px;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 15px;
+  border: none;
+  box-shadow: 0 7px 25px rgb(123, 104, 238, 0.25);
+  transition: all 0.3s ease-out 0s;
+  font-family: "Space Grotesk", sans-serif;
+}
+.Btn_1:hover {
+  background-color: #0a58ca;
+  color: #fff;
+}
+.Btn_2 {
+  background-color: #ffbd39;
+  padding: 12px 40px;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 15px;
+  border: none;
+  box-shadow: 0 7px 25px rgb(123, 104, 238, 0.25);
+  transition: all 0.3s ease-out 0s;
+  font-family: "Space Grotesk", sans-serif;
+}
+.Btn_2:hover {
+  background-color: #0a58ca;
+  color: #fff;
+}
+
+/* Contact Styles */
+.Avtar_Circle {
+  border-radius: 50%;
+  overflow: hidden;
+  transform: translate(0);
+}
+.Name_Text {
+  color: #fff;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.441em;
+  font-family: "Space Grotesk", sans-serif;
+  margin-bottom: 8px;
+}
+.Name_Des_Contact {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 1.083em;
+  color: #8895aa;
+}
+.Get_Touch {
+  color: #fff;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.231em;
+  margin-bottom: 40px;
+  display: inline-block;
+  text-decoration: none;
+  font-family: "Space Grotesk", sans-serif;
+}
+.Contact_Box {
+  flex-direction: row;
+  gap: 65px;
+  font-weight: 700;
+  color: #c3cad5;
+  letter-spacing: 0.06em;
+  text-transform: capitalize;
+  font-size: 16px;
+  line-height: 1.125em;
+}
+.Email_Link {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.273em;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.Line_wrapper {
+  background-color: #5d6c83;
+  width: 100%;
+  min-height: 3px;
+  margin-top: 6px;
+}
+.Underline {
+  background-color: #ffffff;
+  min-height: 3px;
+}
+.Contact_Bg hr {
+  height: 3px;
+  background-color: #393939;
+  margin-bottom: 0;
+}
+
+/* footer */
+.footer_bg {
+  background-color: rgb(24, 24, 24);
+}
+.footer_bg ul {
+  list-style-type: none;
+  flex-direction: row;
+  display: flex;
+  gap: 22px;
+  padding: 0px;
+}
+.Copyright a {
+  color: #cccccc;
+}
+.footer_bg .navbar .nav-list {
+  gap: 25px;
+}
+.footer_bg .navbar .nav-item a {
+  color: #cccccc;
+  font-size: 1.0rem;
+}
+
+/* Education Section */
+.Education_bg {
+  background-color: #000000;
+}
+.My_Education {
+  font-size: 108px;
+  color: #ffffff;
+  position: relative;
+  font-weight: 400;
+  line-height: inherit;
+}
+
+@media (max-width:576px) {
+  .My_Education {
+    font-size: 43px;
+  }
+}
+
+.My_Education p {
+  font-family: "Space Grotesk", sans-serif;
+}
+.line_left {
+  position: relative;
+}
+
+.line_left::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: 100%;
+  top: 50%;
+  width: 100%;
+  height: 5px;
+  background: #7b68ee;
+}
+.line_right {
+  position: relative;
+}
+.line_right::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 100%;
+  top: 50%;
+  width: 100%;
+  height: 5px;
+  background: #7b68ee;
+}
+.Education_SubBox {
+  padding-bottom: 30px;
+}
+.Education_Line {
+  border: 2px solid rgb(255, 252, 252);
+  /* top: 1rem; */
+  width: 2px !important;
+  /* z-index: 3; */
+  position: absolute !important;
+  left: calc(50% - 1px);
+}
+.Apple_Box {
+  opacity: 1;
+  transform: translateZ(0);
+  transition-timing-function: ease;
+  transition-duration: 3s;
+  transition-property: opacity, transform;
+  padding: 0px 2rem 0px 2rem;
+  transition: opacity 0.2s ease-in-out;
+}
+.AIcon_Box {
+  width: 48px;
+  transform: rotate(0deg) scaleX(1) scaleY(1);
+}
+.AIcon_Box svg {
+  color: #2d2d2d;
+  height: 3rem;
+  width: 3rem;
+  transform: rotate(0deg) scaleX(1) scaleY(1);
+  transition: transfrom 0.1s ease-in-out;
+}
+.Edu_Title {
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: #ffbd39;
+  margin-bottom: 0.5rem;
+  font-family: "Space Grotesk", sans-serif;
+}
+.Edu_Des {
+  color: #7b68ee;
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.Expre_Des {
+  color: #ffffff;
+  display: inline-block;
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  line-height: 1.75;
+  font-family: "Space Grotesk", sans-serif;
+}
+.Education_SubBox::after {
+  background-color: green;
+  height: 4px;
+  position: absolute;
+  top: 0.75rem;
+  width: 1rem;
+  z-index: 4;
+}
+
+/* My Sills */
+.Skill_Icon_Circle {
+  border-radius: 50%;
+  padding: 12px;
+  background-color: #7b68ee;
+  width: 90px;
+  height: 90px;
+  font-size: 50px;
+  color: #fff;
+}
+.Skill_Icon_Title {
+  font-size: 40px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.211em;
+  font-family: "Space Grotesk", sans-serif;
+}
+.Skill_Line {
+  width: fit-content;
+  background-color: #ffbd39;
+  padding: 2px 50px;
+}
+
+/* Swiper */
+.swiper {
+  height: fit-content;
+  z-index: 0 !important;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: #000000;
+  border-radius: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+}
+
+.swiper-slide p {
+  font-size: 17px;
+}
+
+@media (min-width: 992px) {
+  .swiper-wrapper .col-lg-4 {
+    flex: 0 0 auto;
+    width: 35% !important;
+  }
+}
+
+
+.Sub_Work_Box{
+  background-color: #181818;
+  height: 280px;
+  
+  transition: transform 0.3s ease-in-out;
+}
+.Sub_Work_Box img{
+  height: 100%;
+  width: 100%;
+  outline: 3px solid #7b68ee;
+  border-radius: 16px;
+
+
+}
+.Sub_Work_Box img:hover{
+  transform: scale(1.05);
+}

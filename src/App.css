@@ -29,7 +29,6 @@ body {
     padding-right: 15px !important;
     padding-left: 15px !important;
   }
-  
 }
 .container {
   max-width: 1140px !important;
@@ -49,7 +48,7 @@ body {
 }
 
 .logo h1 {
-  font-size: 2.0rem;
+  font-size: 2rem;
   margin: 0;
   color: #fff;
 }
@@ -178,13 +177,12 @@ body {
   display: inline-block;
   margin: 0px 3px;
 }
-.About_Icon{
+.About_Icon {
   width: fit-content;
   padding: 11px;
   border-radius: 50%;
   background-color: #b5b2c83d;
-  display: flex
-;
+  display: flex;
   justify-content: center;
   align-items: center;
 }
@@ -302,7 +300,7 @@ body {
 }
 .footer_bg .navbar .nav-item a {
   color: #cccccc;
-  font-size: 1.0rem;
+  font-size: 1rem;
 }
 
 /* Education Section */
@@ -317,7 +315,7 @@ body {
   line-height: inherit;
 }
 
-@media (max-width:576px) {
+@media (max-width: 576px) {
   .My_Education {
     font-size: 43px;
   }
@@ -471,21 +469,19 @@ body {
   }
 }
 
-
-.Sub_Work_Box{
+.Sub_Work_Box {
   background-color: #181818;
   height: 280px;
-  
+
   transition: transform 0.3s ease-in-out;
 }
-.Sub_Work_Box img{
+.Sub_Work_Box img {
   height: 100%;
   width: 100%;
   outline: 3px solid #7b68ee;
   border-radius: 16px;
-
-
 }
-.Sub_Work_Box img:hover{
+.Sub_Work_Box img:hover {
   transform: scale(1.05);
 }
+

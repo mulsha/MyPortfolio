@@ -9,7 +9,7 @@ import Education from "./Component/Education";
 import Skills from "./Component/Skills";
 import "aos/dist/aos.css";
 import Project from "./Component/Project";
-import Sub_Skill from "./Component/Sub_Skill";
+// import Sub_Skill from "./Component/Sub_Skill";
 
 
 

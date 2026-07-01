@@ -91,7 +91,7 @@ function Education() {
                     <div className="d-inline-flex mb-2">
                       <div className="d-flex text-lg-end">
                         <div className="AIcon_Box">
-                          <img src={Dwarkesh} height={40} alt="Dwarkesh"/>
+                          <img src={Dwarkesh} height={40} alt="Dwarkesh" />
                         </div>
                       </div>
                     </div>
@@ -134,7 +134,7 @@ function Education() {
                     <div className="d-inline-flex mb-2">
                       <div className="d-flex text-lg-end">
                         <div className="AIcon_Box">
-                          <img src={Infinity} height={40} alt="Infinity"/>
+                          <img src={Infinity} height={40} alt="Infinity" />
                         </div>
                       </div>
                     </div>
@@ -155,26 +155,24 @@ function Education() {
                     <div className="d-inline-flex mb-2">
                       <div className="d-flex text-lg-end">
                         <div className="AIcon_Box">
-                          <img src={Degree} height={40} alt="Degree"/>
+                          <img src={Degree} height={40} alt="Degree" />
                         </div>
                       </div>
                     </div>
-                    <p className="Edu_Title">
-                      Babasaheb Ambedkar Open University{" "}
-                    </p>
-                    <p className="Edu_Des">Aug 2024 - Pursuing</p>
+                    <p className="Edu_Title">L J University </p>
+                    <p className="Edu_Des">June 2025 - Pursuing</p>
                   </div>
                   <div
                     data-aos="fade-left"
                     className="Apple_Box col-lg-6 text-lg-start align-content-center"
                   >
                     <p className="Edu_Title">
-                      Master of Science in Information Technology(Msc IT)
+                      Master of Computer Applications (MCA)
                     </p>
                     <p className="Expre_Des">
-                      Currently pursuing a Master of Science in Information
-                      Technology, enhancing skills in software development, data
-                      analysis, and system design.
+                      Currently pursuing a Master of Computer Applications ,
+                      enhancing skills in software development, data analysis,
+                      and system design.
                     </p>
                   </div>
                 </div>
@@ -204,7 +202,7 @@ function Education() {
                     <div className="d-inline-flex mb-2">
                       <div className="d-flex text-lg-end">
                         <div className="AIcon_Box">
-                          <img src={Graduate} height={40} alt="Graduate"/>
+                          <img src={Graduate} height={40} alt="Graduate" />
                         </div>
                       </div>
                     </div>
